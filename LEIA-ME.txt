@@ -1,0 +1,2 @@
+Instituto de Beleza Taty — site base
+Extraia o ZIP e abra index.html. Para Vercel, importe a pasta com index.html na raiz do projeto, preset Other, sem comando de build. Confirme endereço, telefone e serviços antes de publicar. WhatsApp não confirmado: usamos ligação. Fotos ilustrativas reutilizadas de material gerado por IA, com saturação reduzida. Não há avaliações inventadas. O mapa e fontes externas precisam de internet. Logo tipográfica provisória.
